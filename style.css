@@ -702,6 +702,18 @@ a.navbar-left:hover .navbar-name {
   color: var(--accent);
 }
 
+.post-notice {
+  /* background: #f9ce4e7e; */
+  background: lightgray;
+  padding: 0.2rem;
+  padding-left: 0.5em;
+  border-radius: 18px;
+  border-width: 1px;
+  border-style: solid;
+  /* border-color: #ff00007e; */
+  border-color: gray;
+}
+
 .post-readmore {
   display: inline-block;
   font-size: 0.88em;
