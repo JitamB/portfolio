@@ -22,9 +22,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 POSTS_DIR = ROOT / "posts"
 BLOG_FILE = ROOT / "blog.html"
-WORDS_PER_MIN = 200
+WORDS_PER_MIN = 150
 DATE_FORMATS = ("%B %d, %Y", "%b %d, %Y")
 
+
+VOID_ELEMENTS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 
 class PostParser(HTMLParser):
     """Pulls title, date, tags and body word count out of a post file."""
@@ -40,7 +42,7 @@ class PostParser(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         classes = dict(attrs).get("class", "").split()
-        if self._body_depth > 0:
+        if self._body_depth > 0 and tag not in VOID_ELEMENTS:
             self._body_depth += 1
         if "post-body" in classes:
             self._body_depth = 1
@@ -53,7 +55,7 @@ class PostParser(HTMLParser):
             self.tags.append("")
 
     def handle_endtag(self, tag):
-        if self._body_depth > 0:
+        if self._body_depth > 0 and tag not in VOID_ELEMENTS:
             self._body_depth -= 1
         self._capture = None
 
