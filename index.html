@@ -99,9 +99,25 @@
       <h2 class="section-heading">Experience</h2>
 
       <div class="exp-entry">
+        <h3>Dev &amp; Analyst Intern</h3>
+        <div class="exp-org">— Zlice Pvt Ltd</div>
+        <div class="exp-period">Jun 2026 - Present</div>
+        <div class="exp-details">
+          <ul>
+            <li>Developed backend order-management APIs on a Supabase database, supporting the complete order
+              lifecycle for 2500+ users.</li>
+            <li>Created a geospatial dashboard with Leaflet to plot order coordinates across canteens and delivery
+              zones for a clear view of demand.</li>
+            <li>Built a retention-analytics layer exposing a 53% non-returning cohort and segmented it across 23
+              halls to drive the re-engagement roadmap.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-entry">
         <h3>SNN-based Quadratic Programming</h3>
         <div class="exp-org">— University of Oulu, Finland</div>
-        <div class="exp-period">Apr 2026 - Present</div>
+        <div class="exp-period">May 2026 - Present</div>
         <div class="exp-details">
           <ul>
             <li>Formulating a Chance-Constrained QP (CCQP) over the alloy composition simplex via a Gaussian Process
@@ -141,6 +157,7 @@
       <div class="skills-category">
         <div class="skills-label">ML / AI</div>
         <div class="skills-tags">
+          <span class="skill-tag">PyTorch</span>
           <span class="skill-tag">TensorFlow</span>
           <span class="skill-tag">Scikit-learn</span>
           <span class="skill-tag">Pandas</span>
@@ -149,6 +166,7 @@
           <span class="skill-tag">Matplotlib</span>
           <span class="skill-tag">NLP</span>
           <span class="skill-tag">RAG</span>
+          <span class="skill-tag">Hugging Face</span>
         </div>
       </div>
 
@@ -160,6 +178,7 @@
           <span class="skill-tag">Expo</span>
           <span class="skill-tag">Streamlit</span>
           <span class="skill-tag">Bootstrap</span>
+          <span class="skill-tag">Leaflet</span>
         </div>
       </div>
 
@@ -167,12 +186,17 @@
         <div class="skills-label">Tools &amp; Platforms</div>
         <div class="skills-tags">
           <span class="skill-tag">Git / GitHub</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">SQLite</span>
           <span class="skill-tag">VS Code</span>
           <span class="skill-tag">Jupyter Notebook</span>
           <span class="skill-tag">Google Colab</span>
           <span class="skill-tag">Kaggle</span>
           <span class="skill-tag">Xcode</span>
           <span class="skill-tag">Autodesk Fusion 360</span>
+          <span class="skill-tag">Bash</span>
+          <span class="skill-tag">LaTeX</span>
+          <span class="skill-tag">PostHog</span>
         </div>
       </div>
     </section>
@@ -185,9 +209,81 @@
 
       <div class="project-block">
         <div class="project-text">
+          <h3>CascadeGuard</h3>
+          <p>A spatio-temporal GNN rail digital twin that predicts delays and re-routes passengers
+             <!-- — deployed as a full-stack app (FastAPI + React Native + React) with 110 automated tests, lifting tail-recall 2.5x over a -->
+            <!-- non-graph baseline. -->
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">PyTorch Geometric</span>
+            <span class="tech-badge">FastAPI</span>
+            <span class="tech-badge">React Native</span>
+            <span class="tech-badge">SimPy</span>
+          </div>
+        </div>
+        <a href="https://github.com/JitamB/Railway-Rerouting" target="_blank" class="project-link-btn">View on
+          GitHub</a>
+      </div>
+
+      <div class="project-block">
+        <div class="project-text">
+          <h3>Multithreaded MD Simulator</h3>
+          <p>An N-body molecular dynamics simulator in C++ — cell-list decomposition cuts complexity from O(N²) to
+            O(N), and a custom jthread pool delivers a 4.5x speedup
+             <!-- while conserving energy to &lt;0.05% drift over 20k steps. -->
+            </p>
+          <div class="project-tech">
+            <span class="tech-badge">C++</span>
+            <span class="tech-badge">Multithreading</span>
+            <span class="tech-badge">Physics Simulation</span>
+          </div>
+        </div>
+        <a href="https://github.com/JitamB/Multithreaded-Molecular-Dynamics-Simulator" target="_blank"
+          class="project-link-btn">View on GitHub</a>
+      </div>
+
+      <div class="project-block">
+        <div class="project-text">
+          <h3>Microstructural Crack Propagation Prediction</h3>
+          <p>
+            <!-- Reframes 2D fracture mechanics as a state-space search problem —  -->
+            A* search over a Voronoi-tessellated
+            microstructure with a provably admissible heuristic, validated via a 10,000-trial Monte Carlo reliability
+            analysis.</p>
+          <div class="project-tech">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">A* Search</span>
+            <span class="tech-badge">Monte Carlo</span>
+          </div>
+        </div>
+        <a href="https://github.com/JitamB/Microstructural-Crack-Propagation-Prediction-using-Classical-AI"
+          target="_blank" class="project-link-btn">View on GitHub</a>
+      </div>
+
+      <div class="project-block">
+        <div class="project-text">
+          <h3>Explore KGP</h3>
+          <p>A gamified campus exploration app with a "fog of war" mechanic over a 23,456-tile geohash map of IIT
+            KGP 
+            <!-- — the map reveals itself only as you physically walk through the world, guarded by a 3-gate -->
+            <!-- anti-spoof GPS filter. Built with React Native and Expo. -->
+          </p>
+          <div class="project-tech">
+            <span class="tech-badge">React Native</span>
+            <span class="tech-badge">Expo</span>
+            <span class="tech-badge">Geolocation</span>
+          </div>
+        </div>
+        <a href="https://github.com/JitamB/explore-kgp" target="_blank" class="project-link-btn">View on GitHub</a>
+      </div>
+
+      <div class="project-block">
+        <div class="project-text">
           <h3>Real-Time Financial RAG Bot</h3>
           <p>A real-time RAG engine for financial analysis — listens to live markets, processes news streams, and reads
-            uploaded documents to provide instant, data-backed answers.</p>
+            uploaded documents to provide instant, data-backed answers
+            <!-- , with a SQLite concurrency layer keeping live-stream latency under 1s and session-based memory across a live stocks table. -->
+          </p>
           <div class="project-tech">
             <span class="tech-badge">Pathway</span>
             <span class="tech-badge">Streamlit</span>
@@ -199,7 +295,7 @@
           GitHub</a>
       </div>
 
-      <div class="project-block">
+      <!-- <div class="project-block">
         <div class="project-text">
           <h3>Backstory Consistency NLP</h3>
           <p>A RAG-based NLP pipeline that verifies character backstories against entire books to detect narrative
@@ -213,32 +309,7 @@
         </div>
         <a href="https://github.com/JitamB/Backstory-Consistency-NLP" target="_blank" class="project-link-btn">View on
           GitHub</a>
-      </div>
-
-      <div class="project-block">
-        <div class="project-text">
-          <h3>Explore KGP</h3>
-          <p>A gamified campus exploration app with a "fog of war" mechanic — the map reveals itself only as you
-            physically walk through the world. Built with React Native and Expo.</p>
-          <div class="project-tech">
-            <span class="tech-badge">React Native</span>
-            <span class="tech-badge">Expo</span>
-            <span class="tech-badge">Geolocation</span>
-          </div>
-        </div>
-        <a href="https://github.com/JitamB/explore-kgp" target="_blank" class="project-link-btn">View on GitHub</a>
-      </div>
-
-      <div class="project-block">
-        <div class="project-text">
-          <h3>2048 Number Rush</h3>
-          <p>A fun, interactive recreation of the classic 2048 sliding puzzle game.</p>
-          <div class="project-tech">
-            <span class="tech-badge">JavaScript</span>
-          </div>
-        </div>
-        <a href="https://github.com/JitamB/2048-number-rush" target="_blank" class="project-link-btn">View on GitHub</a>
-      </div>
+      </div> -->
     </section>
 
     <!-- ===== Position of Responsibility ===== -->
@@ -253,8 +324,8 @@
         <div class="por-period">Nov 2024 – Apr 2026</div>
         <div class="por-details">
           <ul>
-            <li>Managed and led the sponsorship team to secure |8Lakh+ in fund across 2025–26 cycles
-              from 10+ corporate partners</li>
+            <li>Managed and led a sponsorship team of 20 members to secure ₹10 Lakh+ in funds across 2025–26 cycles
+              from 15+ corporate partners and alumni</li>
           </ul>
         </div>
       </div>
@@ -271,8 +342,8 @@
         <div class="por-period">Oct 2024 – Apr 2025</div>
         <div class="por-details">
           <ul>
-            <li>Coordinated different General Championship events and performed in the Gold winning Illumination and
-              Rangoli’24</li>
+            <li>Coordinated 4 General Championship events and 2 Intra-Hall initiatives; contributed to the
+              Gold-winning Illumination and Rangoli '24</li>
           </ul>
         </div>
       </div>
@@ -285,6 +356,7 @@
         <li>Hall Literary Team - GC Gold (Hindi Elocution), SFM and Clay Modelling Team</li>
         <li>Wing Representative at Azad Hall of Residence</li>
         <li>Best Volunteer of NSS Unit 15 for the academic year 2024–25</li>
+        <li>Mentored 5 juniors from the Dept as an SWG mentor, guiding them through academics and beyond</li>
       </ul>
     </section>
 
