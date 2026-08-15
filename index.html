@@ -129,28 +129,12 @@
       <h2 class="section-heading">Experience</h2>
 
       <div class="exp-entry">
-        <h3>Dev &amp; Analyst Intern</h3>
-        <div class="exp-org">— Zlice Pvt Ltd</div>
-        <div class="exp-period">Jun 2026 - Present</div>
-        <div class="exp-details">
-          <ul>
-            <li>Developed backend order-management APIs on a Supabase database, supporting the complete order
-              lifecycle for 2500+ users.</li>
-            <li>Created a geospatial dashboard with Leaflet to plot order coordinates across canteens and delivery
-              zones for a clear view of demand.</li>
-            <li>Built a retention-analytics layer exposing a 53% non-returning cohort and segmented it across 23
-              halls to drive the re-engagement roadmap.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="exp-entry">
         <h3>SNN-based Quadratic Programming</h3>
         <div class="exp-org">— University of Oulu, Finland</div>
         <div class="exp-period">May 2026 - Present</div>
         <div class="exp-details">
           <ul>
-            <li>Formulating a Chance-Constrained QP (CCQP) over the alloy composition simplex via a Gaussian Process
+            <!-- <li>Formulating a Chance-Constrained QP (CCQP) over the alloy composition simplex via a Gaussian Process
               surrogate for multi-
               property steel alloy design, achieving probabilistic yield-strength targeting <5% constraint violation
                 rate on Matbench samples.</li>
@@ -161,7 +145,27 @@
             <li>Benchmarking the proposed SNN-CCQP framework against classical convex solvers (CVXPY/OSQP, SOCP) and
               state-of-the-art
               Bayesian optimisation (BoTorch) on the Matbench steels dataset, evaluating optimality gap, constraint
-              satisfaction rate </li>
+              satisfaction rate </li> -->
+
+              <li>Deriving a correspondence between Poisson spike-train noise in an SNN solver and Gaussian uncertainty propagation</li>
+              <li>Formulating a Chance-Constrained QP over alloy composition for multi-property steel design, targeting &lt;5% constraint violation</li>
+              <li>Benchmarking the proposed SNN-CCQP framework against classical convex solvers, evaluating the optimality gap</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-entry">
+        <h3>Dev &amp; Analyst Intern</h3>
+        <div class="exp-org">— Zlice Pvt Ltd</div>
+        <div class="exp-period">Jun 2026 - Aug 2026</div>
+        <div class="exp-details">
+          <ul>
+            <li>Developed backend order-management APIs on a Supabase database, supporting the complete order
+              lifecycle for 2500+ users.</li>
+            <li>Created a geospatial dashboard with Leaflet to plot order coordinates across canteens and delivery
+              zones for a clear view of demand.</li>
+            <li>Built a retention-analytics layer exposing a 53% non-returning cohort and segmented it across 23
+              halls to drive the re-engagement roadmap.</li>
           </ul>
         </div>
       </div>
@@ -240,6 +244,24 @@
 
       <div class="project-block">
         <div class="project-text">
+          <h3>VEDAS</h3>
+          <p>A tag-anchored Industrial Knowledge Graph on Neo4j, fusing graph and vector retrieval — a resolution
+            cascade lifted tag accuracy from 50% to 100%, and hybrid retrieval lifted answer coverage by 24 points.
+            Includes a LangGraph RCA agent running evidence-grounded 5-Why analysis and flagging real PESO/OISD
+            compliance gaps.</p>
+          <div class="project-tech">
+            <span class="tech-badge">Neo4j</span>
+            <span class="tech-badge">LangGraph</span>
+            <span class="tech-badge">Knowledge Graph</span>
+            <span class="tech-badge">RAG</span>
+          </div>
+        </div>
+        <a href="http://github.com/JitamB/VEDAS--virtual-engineering-n-document-analytic-system/" target="_blank"
+          class="project-link-btn">View on GitHub</a>
+      </div>
+
+      <div class="project-block">
+        <div class="project-text">
           <h3>CascadeGuard</h3>
           <p>A spatio-temporal GNN rail digital twin that predicts delays and re-routes passengers
              <!-- — deployed as a full-stack app (FastAPI + React Native + React) with 110 automated tests, lifting tail-recall 2.5x over a -->
@@ -253,6 +275,23 @@
           </div>
         </div>
         <a href="https://github.com/JitamB/Railway-Rerouting" target="_blank" class="project-link-btn">View on
+          GitHub</a>
+      </div>
+
+      <div class="project-block">
+        <div class="project-text">
+          <h3>FinRAG</h3>
+          <p>A real-time RAG engine for financial analysis — ingests live news and stock-price streams via Pathway's
+            differential dataflow with zero re-indexing, using two-stage retrieval (bi-encoder recall, FlashRank
+            cross-encoder reranking) for precise, data-backed answers.</p>
+          <div class="project-tech">
+            <span class="tech-badge">Pathway</span>
+            <span class="tech-badge">Streamlit</span>
+            <span class="tech-badge">SQLite</span>
+            <span class="tech-badge">LLM</span>
+          </div>
+        </div>
+        <a href="https://github.com/JitamB/Real-Time-Financial-RAG-Bot" target="_blank" class="project-link-btn">View on
           GitHub</a>
       </div>
 
@@ -295,7 +334,7 @@
         <div class="project-text">
           <h3>Explore KGP</h3>
           <p>A gamified campus exploration app with a "fog of war" mechanic over a 23,456-tile geohash map of IIT
-            KGP 
+            KGP
             <!-- — the map reveals itself only as you physically walk through the world, guarded by a 3-gate -->
             <!-- anti-spoof GPS filter. Built with React Native and Expo. -->
           </p>
@@ -306,24 +345,6 @@
           </div>
         </div>
         <a href="https://github.com/JitamB/explore-kgp" target="_blank" class="project-link-btn">View on GitHub</a>
-      </div>
-
-      <div class="project-block">
-        <div class="project-text">
-          <h3>Real-Time Financial RAG Bot</h3>
-          <p>A real-time RAG engine for financial analysis — listens to live markets, processes news streams, and reads
-            uploaded documents to provide instant, data-backed answers
-            <!-- , with a SQLite concurrency layer keeping live-stream latency under 1s and session-based memory across a live stocks table. -->
-          </p>
-          <div class="project-tech">
-            <span class="tech-badge">Pathway</span>
-            <span class="tech-badge">Streamlit</span>
-            <span class="tech-badge">SQLite</span>
-            <span class="tech-badge">LLM</span>
-          </div>
-        </div>
-        <a href="https://github.com/JitamB/Real-Time-Financial-RAG-Bot" target="_blank" class="project-link-btn">View on
-          GitHub</a>
       </div>
 
       <!-- <div class="project-block">
@@ -374,7 +395,7 @@
         <div class="por-details">
           <ul>
             <li>Coordinated 4 General Championship events and 2 Intra-Hall initiatives; contributed to the
-              Gold-winning Illumination and Rangoli '24</li>
+              Gold-winning Illumination 2024</li>
           </ul>
         </div>
       </div>
