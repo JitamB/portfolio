@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphs, retrieval and agents - Jitam Barman</title>
+  <meta name="description" content="Research by Jitam Barman on systems where structure makes a model&#x27;s answer checkable: a knowledge-graph agent for plant documents, retrieval over live data, and typed graphs for rail delays." />
+  <meta name="author" content="Jitam Barman" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://jitam.in/research/graphs" />
+  <meta property="og:title" content="Graphs, retrieval and agents - Jitam Barman" />
+  <meta property="og:description" content="Research by Jitam Barman on systems where structure makes a model&#x27;s answer checkable: a knowledge-graph agent for plant documents, retrieval over live data, and typed graphs for rail delays." />
+
+  <link rel="stylesheet" href="../../style.css">
+  <script>window.basePath = '../../';</script>
+  <script src="../../script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <div id="nav-placeholder"></div>
+
+  <div class="content">
+
+    <article class="post">
+      <header class="post-head">
+        <div class="post-tags">
+          <span class="post-tag">Graphs</span>
+          <span class="post-tag">Retrieval</span>
+          <span class="post-tag">Agents</span>
+        </div>
+        <h1>Graphs, retrieval and agents</h1>
+      </header>
+
+      <div class="post-body">
+        <p>
+          I'm an undergraduate at IIT Kharagpur. I like systems where structure (a graph, a schema, a citation) makes a
+          model's answer checkable.
+        </p>
+
+        <h2>VEDAS: a knowledge graph and agents for plant documents</h2>
+        <p>
+          A hackathon project. It builds a tag-anchored knowledge graph from engineering drawings, manuals, maintenance
+          records and emails, answers questions by fusing vector search with graph expansion, and cites its sources. A
+          LangGraph agent, prompted rather than trained, does root-cause analysis. Questions it can't answer go to an
+          expert, and the answer is written back into the graph, so the knowledge base grows from use. On a synthetic
+          plant corpus, a resolution cascade took tag matching from 50% to 100%, and graph-aware retrieval added 24
+          points of answer coverage.
+        </p>
+
+        <h2>FinRAG: retrieval over data that is still arriving</h2>
+        <p>
+          Live quotes, news and uploaded documents feed one index that updates incrementally, so deleting a document
+          retracts its chunks immediately with no batch re-index. Retrieval over-fetches by embedding and reranks with a
+          cross-encoder; answers come back in about a second.
+        </p>
+
+        <h2>CascadeGuard: a typed dependency graph</h2>
+        <p>
+          Rail delays spread through platforms, carriages and crews, so I gave the graph network typed edges for each. At
+          a fixed false-alarm rate, removing them halved recall on severe cascades (simulated 12-station corridor).
+        </p>
+
+        <h2>Amazon ML Challenge 2025 (top 15%)</h2>
+        <p>
+          Price prediction from product text and images: parsed and standardised quantities, text embeddings and image
+          features, stacked gradient-boosted models.
+        </p>
+
+        <h2>Also</h2>
+        <p>
+          Time-series research from a market-prediction competition (<a href="../forecasting/">forecasting</a>) and
+          spiking-network optimisation at Oulu (<a href="../optimization/">optimisation</a>).
+        </p>
+
+      <aside class="research-ask">
+        <p><strong>What I'm looking for.</strong> A 4 to 6 month research stay between May and December 2027, through
+          IIT Kharagpur's Semester Away programme, working full time on a problem in your group.</p>
+        <p>CV: <a href="../../cv.pdf">jitam.in/cv.pdf</a> &middot; GitHub: <a href="https://github.com/JitamB"
+            target="_blank">github.com/JitamB</a> &middot; <a
+            href="mailto:barmanjitam@kgpian.iitkgp.ac.in">barmanjitam@kgpian.iitkgp.ac.in</a></p>
+      </aside>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <div id="footer-placeholder"></div>
+
+</body>
+
+</html>

@@ -897,6 +897,30 @@ a.navbar-left:hover .navbar-name {
   margin-bottom: 0;
 }
 
+/* ===== Research pages: closing ask ===== */
+.research-ask {
+  margin-top: 48px;
+  padding: 22px 24px;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid var(--border-light);
+  border-left: 3px solid var(--accent);
+  border-radius: 14px;
+  font-size: 0.95em;
+  line-height: 1.7;
+}
+
+.research-ask p {
+  margin-bottom: 8px;
+}
+
+.research-ask p:last-child {
+  margin-bottom: 0;
+}
+
+.research-ask strong {
+  color: var(--text);
+}
+
 /* ===== Scroll Reveal ===== */
 .reveal {
   opacity: 0;

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forecasting, uncertainty and distribution shift - Jitam Barman</title>
+  <meta name="description" content="Research by Jitam Barman on when a forecast can be trusted to act on: learnability, uncertainty and distribution shift. A market-prediction competition and a rail-delay forecaster." />
+  <meta name="author" content="Jitam Barman" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://jitam.in/research/forecasting" />
+  <meta property="og:title" content="Forecasting, uncertainty and distribution shift - Jitam Barman" />
+  <meta property="og:description" content="Research by Jitam Barman on when a forecast can be trusted to act on: learnability, uncertainty and distribution shift. A market-prediction competition and a rail-delay forecaster." />
+
+  <link rel="stylesheet" href="../../style.css">
+  <script>window.basePath = '../../';</script>
+  <script src="../../script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <div id="nav-placeholder"></div>
+
+  <div class="content">
+
+    <article class="post">
+      <header class="post-head">
+        <div class="post-tags">
+          <span class="post-tag">Forecasting</span>
+          <span class="post-tag">Uncertainty</span>
+          <span class="post-tag">Distribution shift</span>
+        </div>
+        <h1>Forecasting, uncertainty and distribution shift</h1>
+      </header>
+
+      <div class="post-body">
+        <p>
+          I'm an undergraduate at IIT Kharagpur. The question I keep returning to is when a forecast can be trusted to
+          act on: how much of a target is learnable at all, how uncertainty should change a decision, and what to do
+          when the test period doesn't look like training.
+        </p>
+
+        <h2>Alpha Connectome (autumn 2026)</h2>
+        <p>
+          A market-prediction competition: predict two undisclosed indicators of an asset's future move, row by row from
+          the order books of two instruments, on one CPU core with about 90 microseconds per step.
+        </p>
+        <p>
+          The most useful thing I did was work out what the targets were. They turned out to be integer tick multiples,
+          which revealed four hidden asset classes, and following how the labels change showed a round trip against a
+          future exit quote with a target-and-stop structure. That explained where the score was lost: when the next
+          quote change was near, the model separated up from down almost perfectly; when it was far, part of the label
+          was a future race the past cannot settle.
+        </p>
+        <p>
+          Two findings changed how I think about training. The model was neither overfitting nor short of capacity, so
+          gains had to come from better training signals. Feeding it a reconstruction of past outcomes added nothing,
+          yet asking it to predict them during training, with that head dropped at inference, helped consistently across
+          seeds. And since train and test came from visibly different periods (almost perfectly separable), the inputs
+          that held up were the volatility-normalised ones; importance weighting collapsed onto a handful of sequences.
+        </p>
+        <p>
+          I ran it as an experiment log: each idea written down with its decision rule before running, judged by a
+          paired bootstrap across seeds, with about 25 rejected directions recorded. On the public leaderboard I was
+          478th of about 6,000.
+        </p>
+
+        <h2>CascadeGuard: delay cascades on a rail network (2026)</h2>
+        <p>
+          Train delays spread through physical links: a late train holds a platform, hands its carriages to the next
+          service, delays a crew change. I modelled these as typed edges in a spatio-temporal graph network over a
+          simulated 12-station corridor. At a fixed false-alarm rate, removing the links halved recall on severe
+          cascades. Split-conformal intervals decide whether an alert is worth sending, and an out-of-distribution check
+          defers to the timetable when the input looks unfamiliar. The open question for me is what those intervals mean
+          once a cascade has started.
+        </p>
+
+        <h2>Also</h2>
+        <p>
+          At the University of Oulu, with Prof. Shuai Li, I'm working on a spiking-network solver for chance-constrained
+          design, where the solver's noise plays the role of predictive uncertainty. Details on
+          <a href="../optimization/">the optimisation page</a>.
+        </p>
+
+      <aside class="research-ask">
+        <p><strong>What I'm looking for.</strong> A 4 to 6 month research stay between May and December 2027, through
+          IIT Kharagpur's Semester Away programme, working full time on a problem in your group.</p>
+        <p>CV: <a href="../../cv.pdf">jitam.in/cv.pdf</a> &middot; GitHub: <a href="https://github.com/JitamB"
+            target="_blank">github.com/JitamB</a> &middot; <a
+            href="mailto:barmanjitam@kgpian.iitkgp.ac.in">barmanjitam@kgpian.iitkgp.ac.in</a></p>
+      </aside>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <div id="footer-placeholder"></div>
+
+</body>
+
+</html>

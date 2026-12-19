@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Optimisation under uncertainty, spiking solvers and scientific computing - Jitam Barman</title>
+  <meta name="description" content="Research by Jitam Barman: spiking-network solvers for chance-constrained design at the University of Oulu, a bitwise-reproducible parallel molecular-dynamics simulator, and crack propagation as search." />
+  <meta name="author" content="Jitam Barman" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://jitam.in/research/optimization" />
+  <meta property="og:title" content="Optimisation under uncertainty, spiking solvers and scientific computing - Jitam Barman" />
+  <meta property="og:description" content="Research by Jitam Barman: spiking-network solvers for chance-constrained design at the University of Oulu, a bitwise-reproducible parallel molecular-dynamics simulator, and crack propagation as search." />
+
+  <link rel="stylesheet" href="../../style.css">
+  <script>window.basePath = '../../';</script>
+  <script src="../../script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <div id="nav-placeholder"></div>
+
+  <div class="content">
+
+    <article class="post">
+      <header class="post-head">
+        <div class="post-tags">
+          <span class="post-tag">Optimisation</span>
+          <span class="post-tag">Spiking networks</span>
+          <span class="post-tag">Scientific computing</span>
+        </div>
+        <h1>Optimisation under uncertainty, spiking solvers and scientific computing</h1>
+      </header>
+
+      <div class="post-body">
+        <p>
+          I'm an undergraduate at IIT Kharagpur. I'm drawn to problems where a physical or numerical process does part of
+          the reasoning, and to making that process exact enough to trust.
+        </p>
+
+        <h2>Spiking solvers for chance-constrained design</h2>
+        <p>
+          University of Oulu, with Prof. Shuai Li, since May 2026. A Gaussian process predicts a steel's yield strength
+          from its composition, with an uncertainty at each point (Matbench steels, 312 samples, refit inside each
+          cross-validation fold). Asking for a design that clears the target with 95% probability turns, exactly, into a
+          second-order-cone constraint. A spiking network solves the problem by relaxing to its energy minimum, and its
+          Poisson firing makes the decoded output noisy. I'm deriving the correspondence between that noise and the
+          uncertainty in the constraint, so that the solver's noise level is the risk level. A convex solver is faster on
+          29 dimensions; it serves as my correctness check, because the point is a physical noise process doing the
+          probabilistic reasoning.
+        </p>
+
+        <h2>A parallel molecular-dynamics simulator (C++20)</h2>
+        <p>
+          Cell lists made the force computation linear (about 10x faster at 8,000 atoms). The harder part was making the
+          parallel run bitwise identical to the serial one: race-free is not enough, since floating-point addition isn't
+          associative and MD amplifies the last bit, so each atom owns its own writes, checked with ThreadSanitizer and
+          a bitwise test. A symplectic integrator keeps total energy within 0.05% over 20,000 steps.
+        </p>
+
+        <h2>Crack propagation as search</h2>
+        <p>
+          Course project, with Prof. Plaban Kumar Bhowmick. Crack paths through simulated microstructures as A* search
+          over Voronoi grains, with a physics-based cost and a provably admissible heuristic, then Monte Carlo over
+          10,000 runs for a failure-probability distribution.
+        </p>
+
+        <h2>Compute-budgeted forecasting</h2>
+        <p>
+          In a market-prediction competition this autumn I had about 90 microseconds per prediction on one CPU core, so I
+          kept the model under 1 MB to fit the core's L2 cache and wrote the inference kernel in Numba (478th of about
+          6,000 on the public leaderboard; see <a href="../forecasting/">the forecasting page</a>).
+        </p>
+
+      <aside class="research-ask">
+        <p><strong>What I'm looking for.</strong> A 4 to 6 month research stay between May and December 2027, through
+          IIT Kharagpur's Semester Away programme, working full time on a problem in your group.</p>
+        <p>CV: <a href="../../cv.pdf">jitam.in/cv.pdf</a> &middot; GitHub: <a href="https://github.com/JitamB"
+            target="_blank">github.com/JitamB</a> &middot; <a
+            href="mailto:barmanjitam@kgpian.iitkgp.ac.in">barmanjitam@kgpian.iitkgp.ac.in</a></p>
+      </aside>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <div id="footer-placeholder"></div>
+
+</body>
+
+</html>
